@@ -5,3 +5,4 @@ uploads/assessments/
 install.py
 test.py
 test_gemini_ket.py
+!uploads/library/*.mp4
