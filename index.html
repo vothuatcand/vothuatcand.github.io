@@ -548,7 +548,7 @@ body.authenticated .app{display:flex}
       <div class="setting-row"><div><div class="setting-title">Cảnh báo độ tin cậy AI thấp (&lt; 65%)</div><div class="setting-desc">Gắn nhãn lưu ý rà soát video gốc khi ánh sáng hoặc góc quay chưa đạt chuẩn.</div></div><button class="toggle on" id="cfg_flag_low_confidence" onclick="toggleSetting(this)"></button></div>
     </div>
     <div id="serverSettings" class="hidden"><h2 class="card-title">Kết nối Backend FastAPI &amp; AI</h2><p class="card-subtitle" style="margin-bottom:12px">Cấu hình địa chỉ máy chủ Python chạy <code>grader_api.py</code>.</p>
-      <div class="setting-row"><div style="flex:1"><div class="setting-title">Địa chỉ máy chủ API (Backend URL)</div><div class="setting-desc">Mặc định chạy cục bộ tại <code>http://127.0.0.1:8000</code> (hoặc nhập URL Ngrok khi truy cập từ xa).</div><div style="display:flex;gap:8px;margin-top:10px"><input id="cfg_api_base" value="http://127.0.0.1:8000" style="flex:1;padding:9px 11px;border:1px solid #e3e8f0;border-radius:8px;font-size:12px"/><button type="button" class="btn btn-secondary btn-sm" onclick="testServerConnection()">Kiểm tra kết nối</button></div></div></div>
+      <div class="setting-row"><div style="flex:1"><div class="setting-title">Địa chỉ máy chủ API (Backend URL)</div><div class="setting-desc">Mặc định chạy cục bộ tại <code>https://vothuatcand-api.onrender.com</code> (hoặc nhập URL Ngrok khi truy cập từ xa).</div><div style="display:flex;gap:8px;margin-top:10px"><input id="cfg_api_base" value="https://vothuatcand-api.onrender.com" style="flex:1;padding:9px 11px;border:1px solid #e3e8f0;border-radius:8px;font-size:12px"/><button type="button" class="btn btn-secondary btn-sm" onclick="testServerConnection()">Kiểm tra kết nối</button></div></div></div>
       <div class="setting-row"><div><div class="setting-title">Khôi phục bộ nhớ đệm cục bộ</div><div class="setting-desc">Xóa dữ liệu lưu tạm trên trình duyệt và đồng bộ lại toàn bộ từ cơ sở dữ liệu máy chủ.</div></div><button type="button" class="btn btn-danger btn-sm" onclick="resetLocalCache()">Đồng bộ lại từ đầu</button></div>
     </div>
   </div></div>
@@ -561,7 +561,7 @@ body.authenticated .app{display:flex}
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const STORAGE_KEY='vothuat_cand_real_state_v2';
-let API_BASE=(localStorage.getItem('vothuat_api_base')||(window.location.protocol.startsWith('http')?window.location.origin:'http://127.0.0.1:8000')).replace(/\/$/,'');
+let API_BASE=(localStorage.getItem('vothuat_api_base')||(window.location.protocol.startsWith('http')?window.location.origin:'https://vothuatcand-api.onrender.com')).replace(/\/$/,'');
 let serverOnline=false, aiEngineReady=false;
 const iconPlay='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.8c0-.8.9-1.3 1.6-.9l11 7.2a1.1 1.1 0 0 1 0 1.8l-11 7.2a1.1 1.1 0 0 1-1.6-.9V4.8Z"/></svg>';
 
