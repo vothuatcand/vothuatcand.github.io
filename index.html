@@ -658,10 +658,10 @@ function updateServerBadges(){
 
 async function syncAllData(showToast=false){
   try{
-    const health=await apiFetch('/api/health',{timeout:3500});
+    const health=await apiFetch('/api/health',{timeout:45000});
     serverOnline=true;
     aiEngineReady=Boolean(health.ai_ready);
-    const boot=await apiFetch('/api/bootstrap',{timeout:8000});
+    const boot=await apiFetch('/api/bootstrap',{timeout:30000});
     state.users=boot.users;
     state.videos=boot.videos.map(v=>({...v,url:v.url?(v.url.startsWith('http')?v.url:API_BASE+v.url):''}));
     state.questions=boot.questions;
