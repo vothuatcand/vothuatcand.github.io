@@ -1,0 +1,7 @@
+﻿.env
+__pycache__/
+uploads/assessments/
+*.mp4
+install.py
+test.py
+test_gemini_ket.py
