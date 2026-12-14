@@ -561,7 +561,7 @@ body.authenticated .app{display:flex}
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const STORAGE_KEY='vothuat_cand_real_state_v2';
-let API_BASE=(localStorage.getItem('vothuat_api_base')||(window.location.protocol.startsWith('http')?window.location.origin:'https://vothuatcand-api.onrender.com')).replace(/\/$/,'');
+let API_BASE = 'https://vothuatcand-api.onrender.com';
 let serverOnline=false, aiEngineReady=false;
 const iconPlay='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.8c0-.8.9-1.3 1.6-.9l11 7.2a1.1 1.1 0 0 1 0 1.8l-11 7.2a1.1 1.1 0 0 1-1.6-.9V4.8Z"/></svg>';
 
